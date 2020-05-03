@@ -48,6 +48,22 @@ Now, if you open the menu again and select the space you have created, you shoul
 
 ![](https://res.cloudinary.com/ninaw/image/upload/c_scale,w_700/v1588501049/invisionapp_3_vyyvs1.png)
 
+Everyone on your team can now access these two documents. 
+
+### Boards
+
+Use the board you have created as a place to share design ideas such as fonts, colors and moodboards. You can also start collecting assets like images and videos that will be part of your website.
+
+A great resource for free images is files, and collaborate with team members throughout the entire design process.
+
+You can start bringing project ideas to the board and sketching the wireframe together
+
+
+Freehand tools
+https://support.invisionapp.com/hc/en-us/articles/360027579432
+
+How do I create freehands in Slack?
+https://support.invisionapp.com/hc/en-us/articles/360023935052
 ![]()
 
 
