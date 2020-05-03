@@ -86,7 +86,7 @@ For the wireframe,  mobile and tablet layout is enough.
 
 ![](https://res.cloudinary.com/ninaw/image/upload/c_scale,w_700/v1588506931/invisionapp_5_fzrxjc.png)
 
-8. Start building your page wireframe
+8. Start building your page wireframe - there is plenty of space to add more 'screens'
 
 Have a look at the [freehand tutorial](https://support.invisionapp.com/hc/en-us/articles/360027579432) if you need some help.
 
