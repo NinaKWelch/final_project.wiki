@@ -44,8 +44,9 @@ Before you start drawing, open the menu by clicking on _in_ on the top left of t
 
 12. Add the board to the space you created
 
+Now, if you open the menu again and select the space you have created, you should see your freehand and board there.
 
-![]()
+![](https://res.cloudinary.com/ninaw/image/upload/c_scale,w_700/v1588501049/invisionapp_3_vyyvs1.png)
 
 ![]()
 
