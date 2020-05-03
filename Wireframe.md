@@ -34,7 +34,7 @@ Before you start drawing, open the menu by clicking on **_in_** (top left). You 
 
 6. Select **Documents** form the menu and click on the freehand you just created
 
-7. Click on **Share** and select** Add to Space**
+7. Click on **Share** and select **Add to Space**
 
 ***
 ![](https://res.cloudinary.com/ninaw/image/upload/c_scale,w_700/v1588500224/invisionapp_2_xqnvup.png)
