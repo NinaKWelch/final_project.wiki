@@ -12,7 +12,7 @@ I would recommend [InVision Freehand](https://www.invisionapp.com/feature/freeha
 
 1. Create an InVision account at https://projects.invisionapp.com/d/signup
 
-During the onboarding process, you will be asked to, if you want to work with a team or solo. Choose **solo** as you can add the team later. You will also be asked to choose a role - choose a **designer**.
+During the onboarding process, you will be asked, if you want to work with a team or solo. Choose **solo** as you can add the team later. You will also be asked to choose a role - choose a **designer**.
 
 When asked, what you would like to do, select **Brainstorm some ideas**. Last step will be naming your freehand. 
 
