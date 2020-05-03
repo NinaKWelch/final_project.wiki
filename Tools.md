@@ -1,6 +1,6 @@
 # Slack
 
-Set up your own Slack channel to keep communication flowing between team members - you can make plans, set goals and keep each other in the loop.
+Set up your own Slack channel or workspace to keep communication flowing between team members - you can make plans, set goals and keep each other in the loop.
 
 The simplest way to create a group is: 
 
