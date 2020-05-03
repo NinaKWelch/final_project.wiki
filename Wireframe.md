@@ -50,9 +50,9 @@ Now, if you open the menu again and select the space you have created, you shoul
 
 Everyone on your team can now access these two documents. 
 
-## Board
+## What are Boards good for?
 
-Here are some uses for the board you have created:
+You can use the board to collaborate on ideas and as a shared resource. For example, you could:
 
 - Share screenshots of websites that you like the look of
 - Share design ideas such as fonts, colors, icons and moodboards
@@ -62,16 +62,25 @@ A great resource for free images is [Unsplash](https://unsplash.com/).
 
 For more information about how to set the board up, have a look at the [board tutorial](https://support.invisionapp.com/hc/en-us/articles/360027579452).
 
-## Freehand
+## How to create a wireframe with Freehand
 
+All modern web pages use responsive design. In responsive design, your layout will change depending on the screen size - mobile, tablet or desktop. 
 
+For the wireframe,  mobile and tablet layout is enough.
+
+1. Open your freehand document
+
+2. Hold down S key and draw a rectangle that represents your mobile screen (you get straight lines this way)
+
+3. Hold down S key and draw a rectangle that represents your tablet screen
+
+![](https://res.cloudinary.com/ninaw/image/upload/c_scale,w_700/v1588505552/invisionapp_4_pz9kso.png)
 
 Have a look at the [freehand tutorial](https://support.invisionapp.com/hc/en-us/articles/360027579432) if you need some help.
 
 
 
-Freehand tools
-https://support.invisionapp.com/hc/en-us/articles/360027579432
+
 
 How do I create freehands in Slack?
 https://support.invisionapp.com/hc/en-us/articles/360023935052
