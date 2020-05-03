@@ -1,22 +1,22 @@
-## What is a wireframe?
+# What is a wireframe?
 
 A wireframe is a low-fidelity design layout that you do at the beginning of a project. This is where you can start putting together ideas and think about what goes on a page and how the layout might look. 
 
-## How do I create a wireframe?
+# How do I create a wireframe?
 
 Wireframe can be a simple pencil drawing, but there are also many free online tools that you can use.
 
 I would recommend [InVision Freehand](https://www.invisionapp.com/feature/freehand). It's really easy to use and share with your team.
 
-### Setting up
+## Set up
 
 1. Create an InVision account at https://projects.invisionapp.com/d/signup
 
-During the onboarding process, you will be asked to select to work with a team or solo. Choose solo as you can add the team later. You will also be asked to choose a role - choose a designer.
+During the onboarding process, you will be asked to, if you want to work with a team or solo. Choose **solo** as you can add the team later. You will also be asked to choose a role - choose a **designer**.
 
-When asked, what you would like to do select Brainstorm some ideas. Last step will be naming your **freehand** i.e. CFGWireframe. If this is the first time you're using this took, opt of the guided tour.
+When asked, what you would like to do, select **Brainstorm some ideas**. Last step will be naming your freehand i.e. CFGWireframe. If this is the first time you're using this tool, opt for the guided tour.
 
-Before you start drawing, open the menu by clicking on _in_ on the top left of the screen. You will see the freehand you have just created under **Documents**.
+Before you start drawing, open the menu by clicking on **_in_** (top left). You will see the freehand you have just created under **Documents**.
 
 2. Click **Create** (pink button on the left) and select **Spaces**
 
@@ -38,7 +38,7 @@ Before you start drawing, open the menu by clicking on _in_ on the top left of t
 
 9. Open the menu again, click **Create** and select **Boards**
 
-10. Name your new board ie. CFGBoard and give it a decription
+10. Name your new board ie. CFGBoard and give it a description
 
 11. Click on **Share** and select** Add to Space**
 
@@ -50,7 +50,7 @@ Now, if you open the menu again and select the space you have created, you shoul
 
 Everyone on your team can now access these two documents. 
 
-## What are Boards good for?
+# What are Boards good for?
 
 You can use the board to collaborate on ideas and as a shared resource. For example, you could:
 
@@ -60,13 +60,13 @@ You can use the board to collaborate on ideas and as a shared resource. For exam
 
 A great resource for free images is [Unsplash](https://unsplash.com/).
 
-For more information about how to set the board up, have a look at the [board tutorial](https://support.invisionapp.com/hc/en-us/articles/360027579452).
+For more information about how to set up a board, have a look at the [board tutorial](https://support.invisionapp.com/hc/en-us/articles/360027579452).
 
-## How to create a wireframe with Freehand
+# How do I create a wireframe with Freehand?
 
 All modern web pages use responsive design. In responsive design, your layout will change depending on the screen size - mobile, tablet or desktop. 
 
-For the wireframe,  mobile and tablet layout is enough.
+For the wireframe, mobile and tablet layout is enough.
 
 1. Open your freehand document
 
@@ -89,16 +89,3 @@ For the wireframe,  mobile and tablet layout is enough.
 8. Start building your page wireframe - there is plenty of space to add more 'screens'
 
 Have a look at the [freehand tutorial](https://support.invisionapp.com/hc/en-us/articles/360027579432) if you need some help.
-
-
-
-
-
-How do I create freehands in Slack?
-https://support.invisionapp.com/hc/en-us/articles/360023935052
-![]()
-
-
-
-
-![]()
