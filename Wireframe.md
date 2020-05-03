@@ -12,14 +12,33 @@ I would recommend [InVision Freehand](https://www.invisionapp.com/feature/freeha
 
 1. Create an InVision account at https://projects.invisionapp.com/d/signup
 
-During the onboarding process, you will be asked to select to work with a team or solo. Choose solo as you can add the team later. You will also be asked to choose a role - your choice should be a designer.
+During the onboarding process, you will be asked to select to work with a team or solo. Choose solo as you can add the team later. You will also be asked to choose a role - choose a designer.
 
 When asked, what you would like to do select Brainstorm some ideas. Last step will be naming your **freehand** i.e. CFGWireframe. If this is the first time you're using this took, opt of the guided tour.
 
 Before you start drawing, open the documents by clicking on _in_ on the top left of the screen. You will see the freehand you have just created.
 
-![](https://res.cloudinary.com/ninaw/image/upload/c_scale,w_700/v1588499475/invisionapp_1_hob31u.png)
+2. Click **Create** (pink button on the left) and select **Spaces**
 
-Select **Spaces** from the menu and then **Create** 
+![](https://res.cloudinary.com/ninaw/image/upload/c_scale,w_700/v1588499711/invisionapp_1_skpr6t.png)
+
+3. Create a new space ie. CFGTeam
+
+4. Add a description ie. CFG Final Project
+
+5. If you have a team, click on **Share** and invite your other team members
+
+6. Select **Documents** form the menu and click on the freehand you just created
+
+7. Click on **Share** and select** Add to Space**
+
+![](https://res.cloudinary.com/ninaw/image/upload/c_scale,w_700/v1588500224/invisionapp_2_xqnvup.png)
+
+![]()
+
+![]()
 
 
+![]()
+
+![]()
