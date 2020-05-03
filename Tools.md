@@ -2,10 +2,41 @@
 
 Set up your own Slack channel to keep communication flowing between team members - you can make plans, set goals and keep each other in the loop.
 
-1. Select **Add a channel** form the menu on the left
+The simplest way to create a group is: 
 
-2. Click on **Create a channel**, give it a name, description and make it private
+1. Go to CFG Remote Courses Slack workspace
 
-3, Add the people in your team
+2. Select **Add a channel** form the menu on the left
+
+3. Click on **Create a channel**, give it a name, description and make it private
+
+4. Add the people in your team
+
+Alternatively, if you want to create your own team workspace:
+
+1. Go to https://slack.com/intl/en-gb/
+
+2. Click on **Launch Slack** (top right) and select **Create a new workspace**
+
+3. Enter your email and confirm
+
+4. Name your team workspace and what project your team are working on
+
+5. Invite your team members and click **Add teammates** to confirm
+
+6. See your channel on Slack
+
+## Slack Apps
+
+You can add some Slack apps for your channel or workspace. If you chose a channel you app options are limited to those 10 that GFG Remote Courses workspace offers. If you created your own workspace, you can add up to 10 apps of your choice.
+
+1. make sure you are in the right Slack workspace 
+
+2. Select **Apps** from the menu
+
+3. Search for the app you want connect with you channel/workspace and click **Add**. This will open direct you to another page
+
+4. Select **Add to Slack** 
+
 
  
