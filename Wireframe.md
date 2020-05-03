@@ -46,7 +46,7 @@ Before you start drawing, open the menu by clicking on **_in_** (top left). You 
 
 10. Name your new board and give it a description
 
-11. Click on **Share** and select** Add to Space**
+11. Click on **Share** and select **Add to Space**
 
 12. Add the board to the space you created
 
