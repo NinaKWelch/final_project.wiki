@@ -38,7 +38,7 @@ You can add some Slack apps for your channel or workspace.
 
 If you chose a channel you app options are limited to those 10 that GFG Remote Courses workspace offers. If you created your own workspace, you can add up to 10 apps of your choice.
 
-1. make sure you are in the right Slack workspace 
+1. make sure you are in the right Slack channel/workspace 
 
 2. Select **Apps** from the menu
 
