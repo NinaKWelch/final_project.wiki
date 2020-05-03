@@ -34,7 +34,7 @@ If you created another workspace you can switch between **CFG Remote Courses** w
 
 ## Slack Apps
 
-You can add some Slack apps for your channel or workspace. 
+You can add some Slack apps to your channel/workspace. 
 
 If you chose a channel, your app options are limited to those 10 that GFG Remote Courses workspace offers. If you created your own workspace, you can add up to 10 apps of your choice.
 
