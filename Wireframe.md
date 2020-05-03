@@ -84,7 +84,7 @@ For the wireframe,  mobile and tablet layout is enough.
 
 7. Copy the text and paste it to the 'tablet' screen - **command/ctrl + C** to copy, **command/ctrl + V** to paste
 
-![]https://res.cloudinary.com/ninaw/image/upload/c_scale,w_700/v1588506931/invisionapp_5_fzrxjc.png()
+![](https://res.cloudinary.com/ninaw/image/upload/c_scale,w_700/v1588506931/invisionapp_5_fzrxjc.png)
 
 8. Start building your page wireframe
 
