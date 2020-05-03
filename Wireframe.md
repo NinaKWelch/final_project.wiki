@@ -70,11 +70,23 @@ For the wireframe,  mobile and tablet layout is enough.
 
 1. Open your freehand document
 
-2. Hold down S key and draw a rectangle that represents your mobile screen (you get straight lines this way)
+2. Hold down **S** key and draw a rectangle that represents your mobile screen (you get straight lines this way)
 
-3. Hold down S key and draw a rectangle that represents your tablet screen
+3. Hold down **S** key and draw a rectangle that represents your tablet screen
 
 ![](https://res.cloudinary.com/ninaw/image/upload/c_scale,w_700/v1588505552/invisionapp_4_pz9kso.png)
+
+4. Select the **pen** tool, hold down the **shift** key and draw a straight line across the top of each 'screen'
+
+5. Select **text** tool and write your webpage name
+
+6. Select pointer and move the text at the top of the 'mobile' screen
+
+7. Copy the text and paste it to the 'tablet' screen - **command/ctrl + C** to copy, **command/ctrl + V** to paste
+
+![]https://res.cloudinary.com/ninaw/image/upload/c_scale,w_700/v1588506931/invisionapp_5_fzrxjc.png()
+
+8. Start building your page wireframe
 
 Have a look at the [freehand tutorial](https://support.invisionapp.com/hc/en-us/articles/360027579432) if you need some help.
 
@@ -87,6 +99,6 @@ https://support.invisionapp.com/hc/en-us/articles/360023935052
 ![]()
 
 
-![]()
+
 
 ![]()
