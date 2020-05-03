@@ -15,31 +15,36 @@ I would recommend [InVision Freehand](https://www.invisionapp.com/feature/freeha
 During the onboarding process, you will be asked to, if you want to work with a team or solo. Choose **solo** as you can add the team later. You will also be asked to choose a role - choose a **designer**.
 
 When asked, what you would like to do, select **Brainstorm some ideas**. Last step will be naming your freehand. 
+
 If this is the first time you're using this tool, opt for the guided tour.
 
 Before you start drawing, open the menu by clicking on **_in_** (top left). You will see the freehand you have just created under **Documents**.
 
 2. Click **Create** (pink button on the left) and select **Spaces**
 
+***
 ![](https://res.cloudinary.com/ninaw/image/upload/c_scale,w_700/v1588499711/invisionapp_1_skpr6t.png)
+***
 
 3. Create a new space 
 
 4. Add a description 
 
-5. If you have a team, click on **Share** and invite your other team members
+5. If you have a team, click on **Share** and invite the other team members
 
 6. Select **Documents** form the menu and click on the freehand you just created
 
 7. Click on **Share** and select** Add to Space**
 
+***
 ![](https://res.cloudinary.com/ninaw/image/upload/c_scale,w_700/v1588500224/invisionapp_2_xqnvup.png)
+***
 
 8. Add the freehand to the space you just created
 
 9. Open the menu again, click **Create** and select **Boards**
 
-10. Name your new board ie. CFGBoard and give it a description
+10. Name your new board and give it a description
 
 11. Click on **Share** and select** Add to Space**
 
@@ -47,7 +52,9 @@ Before you start drawing, open the menu by clicking on **_in_** (top left). You 
 
 Now, if you open the menu again and select the space you have created, you should see your freehand and board there.
 
+***
 ![](https://res.cloudinary.com/ninaw/image/upload/c_scale,w_700/v1588501049/invisionapp_3_vyyvs1.png)
+***
 
 Everyone on your team can now access these two documents. 
 
@@ -75,7 +82,9 @@ For the wireframe, mobile and tablet layout is enough.
 
 3. Hold down **S** key and draw a rectangle that represents your tablet screen
 
+***
 ![](https://res.cloudinary.com/ninaw/image/upload/c_scale,w_700/v1588505552/invisionapp_4_pz9kso.png)
+***
 
 4. Select the **pen** tool, hold down the **shift** key and draw a straight line across the top of each 'screen'
 
@@ -85,8 +94,10 @@ For the wireframe, mobile and tablet layout is enough.
 
 7. Copy the text and paste it to the 'tablet' screen - **command/ctrl + C** to copy, **command/ctrl + V** to paste
 
+***
 ![](https://res.cloudinary.com/ninaw/image/upload/c_scale,w_700/v1588506931/invisionapp_5_fzrxjc.png)
+***
 
 8. Start building your page wireframe - there is plenty of space to add more 'screens'
 
-Have a look at the [freehand tutorial](https://support.invisionapp.com/hc/en-us/articles/360027579432) if you need some help.
+Have a look at the [freehand tutorial](https://support.invisionapp.com/hc/en-us/articles/360027579432) if you need any help.
