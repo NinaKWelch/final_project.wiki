@@ -102,6 +102,4 @@ For the wireframe, mobile and tablet layout is enough.
 
 Have a look at the [freehand tutorial](https://support.invisionapp.com/hc/en-us/articles/360027579432) if you need any help.
 
-Avoid flashy graphics and images. Instead, try using simple rectangles and squares as placeholders with an “x” through the middle of the box to show where the image will be placed.
-
-Pro tip: You can also do the same thing for videos by using a triangle as a play button at the center of the box.
+Avoid using images. Instead, use rectangles and squares as placeholders with an “x” through the middle of the box to show where the image will be placed. You can also do the same thing for videos by using a triangle as a play button at the center of the box.
