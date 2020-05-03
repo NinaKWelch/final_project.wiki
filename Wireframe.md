@@ -50,13 +50,24 @@ Now, if you open the menu again and select the space you have created, you shoul
 
 Everyone on your team can now access these two documents. 
 
-### Boards
+## Board
 
-Use the board you have created as a place to share design ideas such as fonts, colors and moodboards. You can also start collecting assets like images and videos that will be part of your website.
+Here are some uses for the board you have created:
 
-A great resource for free images is files, and collaborate with team members throughout the entire design process.
+- Share screenshots of websites that you like the look of
+- Share design ideas such as fonts, colors, icons and moodboards
+- Start collecting assets like images and videos that will be part of your website
 
-You can start bringing project ideas to the board and sketching the wireframe together
+A great resource for free images is [Unsplash](https://unsplash.com/).
+
+For more information about how to set the board up, have a look at the [board tutorial](https://support.invisionapp.com/hc/en-us/articles/360027579452).
+
+## Freehand
+
+
+
+Have a look at the [freehand tutorial](https://support.invisionapp.com/hc/en-us/articles/360027579432) if you need some help.
+
 
 
 Freehand tools
