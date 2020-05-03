@@ -1,4 +1,4 @@
-# Slack
+# Slack for teams
 
 Set up your own Slack channel or workspace to keep communication flowing between team members - you can make plans, set goals and keep each other in the loop.
 
