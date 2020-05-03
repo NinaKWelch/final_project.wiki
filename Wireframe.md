@@ -32,7 +32,7 @@ Before you start drawing, open the menu by clicking on **_in_** (top left). You 
 
 5. If you have a team, click on **Share** and invite the other team members
 
-6. Select **Documents** form the menu and click on the freehand you just created
+6. Select **Documents** form the menu and click on the freehand you just created to open
 
 7. Click on **Share** and select **Add to Space**
 
