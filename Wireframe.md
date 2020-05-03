@@ -16,7 +16,7 @@ During the onboarding process, you will be asked to select to work with a team o
 
 When asked, what you would like to do select Brainstorm some ideas. Last step will be naming your **freehand** i.e. CFGWireframe. If this is the first time you're using this took, opt of the guided tour.
 
-Before you start drawing, open the documents by clicking on _in_ on the top left of the screen. You will see the freehand you have just created.
+Before you start drawing, open the menu by clicking on _in_ on the top left of the screen. You will see the freehand you have just created under **Documents**.
 
 2. Click **Create** (pink button on the left) and select **Spaces**
 
@@ -33,6 +33,17 @@ Before you start drawing, open the documents by clicking on _in_ on the top left
 7. Click on **Share** and select** Add to Space**
 
 ![](https://res.cloudinary.com/ninaw/image/upload/c_scale,w_700/v1588500224/invisionapp_2_xqnvup.png)
+
+8. Add the freehand to the space you just created
+
+9. Open the menu again, click **Create** and select **Boards**
+
+10. Name your new board ie. CFGBoard and give it a decription
+
+11. Click on **Share** and select** Add to Space**
+
+12. Add the board to the space you created
+
 
 ![]()
 
