@@ -103,3 +103,12 @@ For the wireframe, mobile and tablet layout is enough.
 Have a look at the [freehand tutorial](https://support.invisionapp.com/hc/en-us/articles/360027579432) if you need any help.
 
 Avoid using images. Instead, use rectangles and squares as placeholders with an “x” through the middle of the box to show where the image will be placed. You can also do the same thing for videos by using a triangle as a play button at the center of the box.
+
+Ask yourself:
+
+- What are the intended goals when user is interacting with this page?
+- How can the content be organised to support these goals?
+- Where should your main message and logo go?
+- What should the user see first when arriving at the page?
+- Where is the call to action?
+- What will the user expect to see on certain areas of the page?
