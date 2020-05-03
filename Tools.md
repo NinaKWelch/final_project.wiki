@@ -2,6 +2,8 @@
 
 Set up your own Slack channel or workspace to keep communication flowing between team members - you can make plans, set goals and keep each other in the loop.
 
+## Slack Channel
+
 The simplest way to create a group is: 
 
 1. Go to **CFG Remote Courses** Slack workspace
@@ -11,6 +13,8 @@ The simplest way to create a group is:
 3. Click on **Create a channel**, give it a name, description and make it private
 
 4. Add the people in your team
+
+## Slack Workspace
 
 Alternatively, if you want to create your own team workspace:
 
