@@ -30,6 +30,8 @@ Alternatively, if you want to create your own team workspace:
 
 If you created another workspace you can switch between **CFG Remote Courses** workspace and your own from the panel that will appear on the left of the menu.
 
+![](https://res.cloudinary.com/ninaw/image/upload/c_scale,w_200/v1588518579/slack_1_ixxiuz.png)
+
 ## Slack Apps
 
 You can add some Slack apps for your channel or workspace. 
@@ -40,7 +42,7 @@ If you chose a channel you app options are limited to those 10 that GFG Remote C
 
 2. Select **Apps** from the menu
 
-3. Search for the app you want connect with you channel/workspace and click **Add**. This will open direct you to another page
+3. Search for the app you want add to your channel/workspace and click **Add**. This will direct you to another page
 
 4. Select **Add to Slack** 
 
