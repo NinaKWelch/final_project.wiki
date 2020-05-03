@@ -14,11 +14,12 @@ I would recommend [InVision Freehand](https://www.invisionapp.com/feature/freeha
 
 During the onboarding process, you will be asked to select to work with a team or solo. Choose solo as you can add the team later. You will also be asked to choose a role - your choice should be a designer.
 
-When asked, what you would like to do select Brainstorm some ideas.
+When asked, what you would like to do select Brainstorm some ideas. Last step will be naming your **freehand** i.e. CFGWireframe. If this is the first time you're using this took, opt of the guided tour.
+
+Before you start drawing, open the documents by clicking on _in_ on the top left of the screen. You will see the freehand you have just created.
+
+![](https://res.cloudinary.com/ninaw/image/upload/c_scale,w_700/v1588499475/invisionapp_1_hob31u.png)
+
+Select **Spaces** from the menu and then **Create** 
 
 
-Create new freehand ie.CFGTeam1
-Start drawing
-
-
-https://www.invisionapp.com/feature/freehand 
