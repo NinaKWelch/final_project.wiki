@@ -46,5 +46,13 @@ If you chose a channel you app options are limited to those 10 that GFG Remote C
 
 4. Select **Add to Slack** 
 
+### Zoom, Jitsi & Google Hangouts
 
- 
+[Zoom](https://audiobookapp.slack.com/apps/A5GE9BMQC-zoom) and [Jitsi](https://audiobookapp.slack.com/apps/A3LN30B7T-jitsi-meet?next_id=0) are both available as Slack apps on **CFG Remote Courses** workspace. If you have your own workspace you can connect [Google hangouts](https://audiobookapp.slack.com/apps/A0F7YS351-google-hangouts).
+
+Which ever one you choose, you can make calls directly form your channel/workspace. This way you can keep all your communication in one place.
+
+### Google Drive 
+
+[Google Drive](https://audiobookapp.slack.com/apps/A6NL8MJ6Q-google-drive) is available as Slack app on **CFG Remote Courses** workspace. This may be useful, if you need to share files like images and videos.
+
