@@ -70,15 +70,16 @@ A great resource for free images is [Unsplash](https://unsplash.com/).
 
 1. Go to the menu, select **Documents** and click on your board to open
 
+***
+![](https://res.cloudinary.com/ninaw/image/upload/c_scale,w_700/v1588598141/invisionapp_7_dnmwty.png)
+***
+
 2. Rename your board with the title of your webpage. If you don't have a title as yet, name it **Working Title**
 
 3. Change the description to what your website is about. Think about the descriptions you see at Google search and try to do something similar
 
 ![](https://res.cloudinary.com/ninaw/image/upload/v1588597103/cfg_runurk.png)
 
-***
-![](https://res.cloudinary.com/ninaw/image/upload/c_scale,w_700/v1588598141/invisionapp_7_dnmwty.png)
-***
 
 4. Click on add button on the right and select **Add a note**
 
