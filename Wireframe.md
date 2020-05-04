@@ -90,7 +90,7 @@ A great resource for free images is [Unsplash](https://unsplash.com/).
 ![](https://res.cloudinary.com/ninaw/image/upload/c_scale,w_700/v1588598139/invisionapp_8_djy9bw.png)
 ***
 
-Now, if you look at your board, there is a note there that everyone in the team can click on and add comments to. In this case, some urls to the websites that you want to emulate.
+Now, if you close the note and look at your board, there is a note there that everyone in the team can click on and add comments to. In this case, some urls to the websites that you want to emulate.
 
 For more information about how to set up a board, have a look at the [board tutorial](https://support.invisionapp.com/hc/en-us/articles/360027579452).
 
