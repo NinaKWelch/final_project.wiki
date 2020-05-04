@@ -71,7 +71,7 @@ A great resource for free images is [Unsplash](https://unsplash.com/).
 1. Go to the menu, select **Documents** and click on your board to open
 
 ***
-![](https://res.cloudinary.com/ninaw/image/upload/c_scale,w_600/v1588598141/invisionapp_7_dnmwty.png)
+![](https://res.cloudinary.com/ninaw/image/upload/c_scale,w_700/v1588598141/invisionapp_7_dnmwty.png)
 ***
 
 2. Rename your board with the title of your webpage. If you don't have a title as yet, name it **Working Title**
@@ -87,7 +87,7 @@ A great resource for free images is [Unsplash](https://unsplash.com/).
 5. Name it **Example websites** and give it a description, for example: "Add websites that can work as examples for this project.'
 
 ***
-![](https://res.cloudinary.com/ninaw/image/upload/c_scale,w_600/v1588598139/invisionapp_8_djy9bw.png)
+![](https://res.cloudinary.com/ninaw/image/upload/c_scale,w_700/v1588598139/invisionapp_8_djy9bw.png)
 ***
 
 Now, if you look at your board, there is a note there that everyone in the team can click on and add comments to. In this case, some urls to the websites that you want to emulate.
