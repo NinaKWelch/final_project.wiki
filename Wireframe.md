@@ -70,7 +70,7 @@ A great resource for free images is [Unsplash](https://unsplash.com/).
 
 For more information about how to set up a board, have a look at the [board tutorial](https://support.invisionapp.com/hc/en-us/articles/360027579452).
 
-# How do I create a wireframe with Freehand?
+# How do I draw with Freehand?
 
 All modern web pages use responsive design. In responsive design, your layout will change depending on the screen size - mobile, tablet or desktop. 
 
