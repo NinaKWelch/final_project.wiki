@@ -134,7 +134,7 @@ This is a wireframe I made with Freehand. I have highlighted interactive element
 
 ![](https://res.cloudinary.com/ninaw/image/upload/c_scale,w_850/v1588682820/invisionapp_10_anuvnq.png)
 
-You can also extent the 'screen' to show all the content:
+You can also extend the 'screen' to show all the content:
 
 ![](https://cdn.dribbble.com/users/18661/screenshots/5579951/shopping-flow_2x.jpg)
 
