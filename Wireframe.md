@@ -129,6 +129,12 @@ Have a look at the [freehand tutorial](https://support.invisionapp.com/hc/en-us/
 Avoid using images. Instead, use rectangles and squares as placeholders with an “x” through the middle of the box to show where the image will be placed. You can also do the same thing for videos by using a triangle as a play button at the center of the box.
 
 ***
+Here is my example:
+
+![](https://res.cloudinary.com/ninaw/image/upload/c_scale,w_900/v1588681827/invisionapp_9_jeiyex.png)
+
+This is another example from the net:
+
 ![](https://cdn.dribbble.com/users/18661/screenshots/5579951/shopping-flow_2x.jpg)
 ***
 
