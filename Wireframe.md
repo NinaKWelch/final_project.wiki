@@ -130,7 +130,7 @@ Avoid using images. Instead, use rectangles and squares as placeholders with an 
 
 ***
 
-This is a wireframe I made with Freehand. All the action arias are in red - you can make your own colour coding for the different elements on the page
+This is a wireframe I made with Freehand. I have highlighted interactive elements in red - you can make your own visual language for the different elements on the page.
 
 ![](https://res.cloudinary.com/ninaw/image/upload/c_scale,w_900/v1588681827/invisionapp_9_jeiyex.png)
 
